@@ -37,6 +37,10 @@ Step 12 : Copy the url and  paste it on Postman.
 Step 13 : Create a dockerfile in http directory and save the code.
 ![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/30133c29-e61e-49db-9da0-72a5a9837625)
 
+Step 14 : To optimize the docker size we are using the multistage to reduce the memory.
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/1ff03e86-b340-4714-a831-4d5918820c07)
+
+
 
 
 
