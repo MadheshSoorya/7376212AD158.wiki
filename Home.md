@@ -32,7 +32,8 @@ Step 11 : Run the code
 ![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/2df74328-1a21-4fd0-9182-5e0210adeef9)
 
 Step 12 : Copy the url and  paste it on Postman to create a API
-![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/0fd36ec2-3647-4f9d-acf0-0fc78a075af3)
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/6bcd6496-dc41-4500-a8ea-277e6e6cb1b7)
+
 
 
 
