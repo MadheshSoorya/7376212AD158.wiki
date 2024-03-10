@@ -14,3 +14,28 @@ Step 4 : Download and install Postman from google.
 Step 5 : Download and install Docker from the browser.
 ![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/b2f34dda-06ba-4507-a068-878f12d37204)
 
+Step 6 : After the installation complete the sign in procedure.
+
+Step 7 : In Vs code do your first program using golang to print the word "Hullo".
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/5f313575-8bd9-4295-85b0-8e753fd05ccc)
+
+Step 8 : Running the hello world program
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/ac44afc4-882a-4b31-b6b8-3867588f7856)
+
+Step 9 : Create a small module with functions you can call from another module.
+![WhatsApp Image 2024-03-10 at 14 17 24_3fbf2bc2](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/50ae75f0-c2b3-4e6b-b259-bd4b9adc724a)
+
+Step 10 : Then Create a new directory to run the text on a http page
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/3b48b7bd-48e5-402b-b7b5-d3409832a642)
+
+Step 11 : Run the code 
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/2df74328-1a21-4fd0-9182-5e0210adeef9)
+
+Step 12 : Copy the url and  paste it on Postman to create a API
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/0fd36ec2-3647-4f9d-acf0-0fc78a075af3)
+
+
+
+
+
+
