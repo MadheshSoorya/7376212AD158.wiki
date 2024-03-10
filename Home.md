@@ -40,6 +40,10 @@ Step 13 : Create a dockerfile in http directory and save the code.
 Step 14 : To optimize the docker size we are using the multistage to reduce the memory.
 ![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/1ff03e86-b340-4714-a831-4d5918820c07)
 
+Step 15 : Push the file to dockerhub 
+![image](https://github.com/MadheshSoorya/7376212AD158/assets/115546211/d20ece05-bd1a-4fa5-8ea4-383fd035224d)
+
+
 
 
 
